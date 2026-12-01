@@ -17,9 +17,6 @@
       "title": "Ice charts (DMI)"
     }
   ],
-  "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
-  ],
   "themes": [
     "Shipping"
   ],
@@ -59,7 +56,6 @@
       "href": "https://workspace-ui-public.cif.gtif.eox.at/api/public/share/public-4wazei3y-02/dmi-ice-charts/flatgeobuf/daily_items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 73423,
       "roles": [
         "collection-mirror"
       ]

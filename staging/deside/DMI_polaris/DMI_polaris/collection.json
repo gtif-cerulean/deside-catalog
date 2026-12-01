@@ -17,9 +17,6 @@
       "title": "POLARIS (DMI)"
     }
   ],
-  "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
-  ],
   "themes": [
     "Shipping"
   ],
@@ -69,7 +66,6 @@
       "href": "https://workspace-ui-public.cif.gtif.eox.at/api/public/share/public-4wazei3y-02/dmi-polaris/daily_items_merged.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 68187,
       "roles": [
         "collection-mirror"
       ]
