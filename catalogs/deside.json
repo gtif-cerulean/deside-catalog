@@ -47,6 +47,9 @@
     "Sea_water_velocity",
     "fast_ice_ngi_eoapi",
     "RCM_eoapi_north_pole",
-    "RCM_eoapi"
+    "RCM_eoapi",
+    "route_optimization_indicator",
+    "drift_deformation_indicator",
+    "harshness"
   ]
 }

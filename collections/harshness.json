@@ -1,0 +1,40 @@
+{
+  "Name": "harshness",
+  "Title": "Harshness Index",
+  "CollectionGroup": "A. Algorithms",
+  "Description": "markdowns/Harshness_Index_4.md",
+  "Themes": [
+    "Shipping",
+    "Aquaculture",
+    "Energy"
+  ],
+  "Agency": [
+    "C-CORE"
+  ],
+  "Resources": [
+    {
+      "Name": "Collection-only",
+      "OverwriteBBox": [
+        -179,
+        55,
+        179,
+        89
+      ]
+    }
+  ],
+  "Process": {
+    "Name": "harshness",
+    "JsonForm": "https://raw.githubusercontent.com/gtif-cerulean/assets/refs/heads/main/jsonforms/harshness.json",
+    "EndPoints": [
+      {
+        "Identifier": "harshnesscollection",
+        "Url": "https://harshness-map.gtif.eox.at/processes/execute-create-harshness/execution",
+        "Method": "POST",
+        "EndPoint": "eoxhub_workspaces",
+        "Body": "https://raw.githubusercontent.com/gtif-cerulean/assets/refs/heads/main/body/harshness.json",
+        "Type": "image/tiff",
+        "Flatstyle": "https://raw.githubusercontent.com/gtif-cerulean/assets/refs/heads/main/styles/harshness.json"
+      }
+    ]
+  }
+}
