@@ -1,0 +1,39 @@
+{
+    "Name": "route_optimization",
+    "Title": "Route Optimization",
+    "CollectionGroup": "A. Algorithms",
+    "Description": "Route Optimization",
+    "Themes": [
+        "Shipping"
+    ],
+    "Sensor": [
+        "Algorithm"
+    ],
+    "Agency": [
+        "Memorial University"
+    ],
+    "Resources": [
+        {
+            "Name": "GeoJSON source",
+            "DataProjection": 4326,
+            "Style": "https://raw.githubusercontent.com/gtif-cerulean/assets/refs/heads/main/styles/dmi_polaris_style.json",
+            "Bbox": [
+                -80.0,
+                65.0,
+                -40.0,
+                78.0
+            ],
+            "TimeEntries": [
+                {
+                    "Time": "20251209",
+                    "Assets": [
+                        {
+                            "Identifier": "route_optimization",
+                            "File": "https://workspace-ui-public.cif.gtif.eox.at/api/public/share/public-4wazei3y-02/202601102145_Qaanaaq_polaris.geojson"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
