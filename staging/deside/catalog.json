@@ -766,6 +766,50 @@
       }
     },
     {
+      "rel": "child",
+      "href": "./route_optimization_indicator/collection.json",
+      "type": "application/json",
+      "title": "Route Optimization",
+      "id": "route_optimization_indicator",
+      "themes": [
+        "Shipping"
+      ],
+      "agency": [
+        "Tien Tran, Memorial University"
+      ],
+      "collection_group": "A. Algorithms"
+    },
+    {
+      "rel": "child",
+      "href": "./Drift_Deformation/collection.json",
+      "type": "application/json",
+      "title": "Sea Ice Drift and Deformation",
+      "id": "Drift_Deformation",
+      "themes": [
+        "Shipping"
+      ],
+      "agency": [
+        "C-CORE"
+      ],
+      "collection_group": "A. Algorithms"
+    },
+    {
+      "rel": "child",
+      "href": "./harshness/collection.json",
+      "type": "application/json",
+      "title": "Harshness Index",
+      "id": "harshness",
+      "themes": [
+        "Shipping",
+        "Aquaculture",
+        "Energy"
+      ],
+      "agency": [
+        "C-CORE"
+      ],
+      "collection_group": "A. Algorithms"
+    },
+    {
       "rel": "self",
       "href": "https://gtif-cerulean.github.io/deside-catalog/deside/catalog.json",
       "type": "application/json"
