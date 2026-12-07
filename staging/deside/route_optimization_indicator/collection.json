@@ -11,6 +11,24 @@
       "title": "DESIDE project catalog"
     },
     {
+      "rel": "child",
+      "href": "./route_optimization/collection.json",
+      "type": "application/json",
+      "title": "Route Optimization",
+      "endpointtype": "GeoJSON source",
+      "id": "route_optimization",
+      "themes": [
+        "Shipping"
+      ],
+      "sensor": [
+        "Algorithm"
+      ],
+      "agency": [
+        "Memorial University"
+      ],
+      "collection_group": "A. Algorithms"
+    },
+    {
       "rel": "service",
       "href": "https://harshness-map.gtif.eox.at/processes/execute-route-optimization/execution",
       "type": "application/geojson",
@@ -125,23 +143,31 @@
     "spatial": {
       "bbox": [
         [
-          -180.0,
-          -90.0,
-          180.0,
-          90.0
+          -80.0,
+          65.0,
+          -40.0,
+          78.0
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          "2026-12-07T13:11:48.469989Z",
-          null
+          "2025-12-09T00:00:00Z",
+          "2025-12-09T00:00:00Z"
         ]
       ]
     }
   },
   "license": "other",
+  "summaries": {
+    "themes": [
+      "Shipping"
+    ],
+    "sensor": [
+      "Algorithm"
+    ]
+  },
   "assets": {
     "North_Pole_Journey": {
       "href": "https://workspace-ui-public.cif.gtif.eox.at/api/public/share/public-4wazei3y-02/north_pole_journey.geojson",
