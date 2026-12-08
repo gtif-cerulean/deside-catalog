@@ -149,8 +149,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-12-07T14:10:44.421840Z",
-          "2026-12-07T14:10:44.421840Z"
+          "2026-12-08T14:53:56.404993Z",
+          "2026-12-08T14:53:56.404993Z"
         ]
       ]
     }
@@ -158,9 +158,9 @@
   "license": "other",
   "summaries": {
     "themes": [
-      "Energy",
+      "Aquaculture",
       "Shipping",
-      "Aquaculture"
+      "Energy"
     ]
   },
   "assets": {
