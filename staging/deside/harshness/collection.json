@@ -149,8 +149,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-12-11T19:24:13.401049Z",
-          "2026-12-11T19:24:13.401049Z"
+          "2026-12-12T18:02:09.408202Z",
+          "2026-12-12T18:02:09.408202Z"
         ]
       ]
     }
@@ -158,8 +158,8 @@
   "license": "other",
   "summaries": {
     "themes": [
-      "Shipping",
       "Aquaculture",
+      "Shipping",
       "Energy"
     ]
   },
