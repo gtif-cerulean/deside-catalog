@@ -18,9 +18,7 @@
       "endpointtype": "Collection-only",
       "id": "harshness",
       "themes": [
-        "Shipping",
-        "Aquaculture",
-        "Energy"
+        "Shipping"
       ],
       "agency": [
         "C-CORE"
@@ -124,9 +122,7 @@
     }
   ],
   "themes": [
-    "Shipping",
-    "Aquaculture",
-    "Energy"
+    "Shipping"
   ],
   "agency": [
     "C-CORE"
@@ -149,8 +145,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-12-13T17:30:16.056092Z",
-          "2026-12-13T17:30:16.056092Z"
+          "2026-12-14T08:31:47.283348Z",
+          "2026-12-14T08:31:47.283348Z"
         ]
       ]
     }
@@ -158,9 +154,7 @@
   "license": "other",
   "summaries": {
     "themes": [
-      "Energy",
-      "Shipping",
-      "Aquaculture"
+      "Shipping"
     ]
   },
   "assets": {

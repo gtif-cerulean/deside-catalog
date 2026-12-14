@@ -803,9 +803,7 @@
       "title": "Harshness Index",
       "id": "harshness",
       "themes": [
-        "Shipping",
-        "Aquaculture",
-        "Energy"
+        "Shipping"
       ],
       "agency": [
         "C-CORE"
