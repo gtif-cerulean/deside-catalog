@@ -69,23 +69,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 2.712,
               "format": "range",
-              "minimum": 2.712,
-              "step": 1
+              "minimum": -5.4,
+              "default": 2.712,
+              "step": 0.2
             },
             "vmax": {
               "type": "number",
-              "default": 35.001,
               "format": "range",
-              "maximum": 52.501,
-              "step": 1
+              "maximum": 43.2,
+              "default": 35.001,
+              "step": 0.2
             }
-          },
-          "format": "minmax"
+          }
         },
         "elevation": {
           "type": "string",
@@ -223,20 +223,19 @@
         }
       },
       "required": [
-        "vminmax",
         "cmap",
+        "vminmax",
         "elevation"
       ]
     },
     "legend": {
       "title": "Water Salinity [1e-3]",
       "scaleType": "continuous",
-      "tickFormat": ".0f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00010",

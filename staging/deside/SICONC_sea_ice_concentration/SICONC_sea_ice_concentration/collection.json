@@ -70,23 +70,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0.0,
               "format": "range",
               "minimum": 0.0,
+              "default": 0.0,
               "step": 0.01
             },
             "vmax": {
               "type": "number",
-              "default": 0.996,
               "format": "range",
-              "maximum": 1.494,
+              "maximum": 1.25,
+              "default": 0.996,
               "step": 0.01
             }
-          },
-          "format": "minmax"
+          }
         },
         "style": {
           "type": "string",
@@ -101,19 +101,18 @@
         }
       },
       "required": [
-        "vminmax",
-        "cmap"
+        "cmap",
+        "vminmax"
       ]
     },
     "legend": {
       "title": "Sea ice area fraction",
       "scaleType": "continuous",
-      "tickFormat": ".2f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00016",

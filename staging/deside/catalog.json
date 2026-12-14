@@ -812,7 +812,7 @@
     },
     {
       "rel": "self",
-      "href": "https://gtif-cerulean.github.io/deside-catalog/deside/catalog.json",
+      "href": "https://gtif-cerulean.github.io/deside-catalog/staging/deside/catalog.json",
       "type": "application/json"
     }
   ],

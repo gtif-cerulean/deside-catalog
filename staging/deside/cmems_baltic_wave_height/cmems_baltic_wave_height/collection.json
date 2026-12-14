@@ -69,23 +69,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0.083,
               "format": "range",
-              "minimum": 0.083,
-              "step": 0.1
+              "minimum": -0.52,
+              "default": 0.083,
+              "step": 0.02
             },
             "vmax": {
               "type": "number",
-              "default": 2.48,
               "format": "range",
-              "maximum": 3.72,
-              "step": 0.1
+              "maximum": 3.08,
+              "default": 2.48,
+              "step": 0.02
             }
-          },
-          "format": "minmax"
+          }
         },
         "style": {
           "type": "string",
@@ -100,19 +100,18 @@
         }
       },
       "required": [
-        "vminmax",
-        "cmap"
+        "cmap",
+        "vminmax"
       ]
     },
     "legend": {
       "title": "Maximum crest trough wave height [m]",
       "scaleType": "continuous",
-      "tickFormat": ".1f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00011",

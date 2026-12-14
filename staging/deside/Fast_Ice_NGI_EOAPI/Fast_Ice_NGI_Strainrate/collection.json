@@ -40,23 +40,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0,
               "format": "range",
-              "minimum": 0,
-              "step": 0.0001
+              "minimum": 0.0,
+              "default": 0.0,
+              "step": 1e-6
             },
             "vmax": {
               "type": "number",
-              "default": 0.0001,
               "format": "range",
-              "maximum": 0.00015000000000000001,
-              "step": 0.0001
+              "maximum": 0.000125,
+              "default": 0.0001,
+              "step": 1e-6
             }
-          },
-          "format": "minmax"
+          }
         },
         "rescale": {
           "type": "string",
@@ -250,7 +250,6 @@
     "legend": {
       "title": "Apparent look-directional average strain rate (in 0-100 mm/km/day)",
       "scaleType": "continuous",
-      "tickFormat": ".4f",
       "domainProperties": [
         "vmin",
         "vmax"

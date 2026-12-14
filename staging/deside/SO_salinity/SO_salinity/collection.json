@@ -70,23 +70,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 30.059,
               "format": "range",
-              "minimum": 30.059,
-              "step": 0.1
+              "minimum": 28.35,
+              "default": 30.059,
+              "step": 0.05
             },
             "vmax": {
               "type": "number",
-              "default": 36.79,
               "format": "range",
-              "maximum": 55.185,
-              "step": 0.1
+              "maximum": 38.5,
+              "default": 36.79,
+              "step": 0.05
             }
-          },
-          "format": "minmax"
+          }
         },
         "elevation": {
           "type": "string",
@@ -212,20 +212,19 @@
         }
       },
       "required": [
-        "vminmax",
         "cmap",
+        "vminmax",
         "elevation"
       ]
     },
     "legend": {
       "title": "Salinity [/10^3]",
       "scaleType": "continuous",
-      "tickFormat": ".1f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "sci:doi": "10.48670/moi-00016",
