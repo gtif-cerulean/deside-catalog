@@ -5,7 +5,7 @@
 name: Deploy main
 
 on:
-  # Triggers the workflow on push or pull request events but only for the "main" branch
+  # Pushes to main trigger production builds.
   push:
     branches: ["main"]
 
@@ -27,6 +27,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+        with:
+          # Scheduled runs inherit the default branch, which is staging.
+          ref: main
       - name: Build
         env:
           SH_INSTANCE_ID: ${{ secrets.SH_INSTANCE_ID }}

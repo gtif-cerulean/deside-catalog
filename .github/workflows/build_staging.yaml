@@ -1,11 +1,11 @@
 # This is a basic workflow takes care of building and deploying
-# catalog when pushing to main branch
+# catalog when pushing to the staging branch
 
 # Simple workflow for deploying static content to GitHub Pages
 name: Deploy staging
 
 on:
-  # Triggers the workflow on push or pull request events but only for the "main" branch
+  # Pushes to staging trigger staging builds.
   push:
     branches: ["staging"]
 
@@ -27,6 +27,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+        with:
+          ref: staging
       - name: Build
         env:
           SH_INSTANCE_ID: ${{ secrets.SH_INSTANCE_ID }}
@@ -34,7 +36,12 @@ jobs:
           SH_CLIENT_SECRET: ${{ secrets.SH_CLIENT_SECRET }}
         # actually run the catalog generation
         run: |
-          docker run -v "$PWD:/workspace" -w "/workspace" -e SH_INSTANCE_ID="$SH_INSTANCE_ID" -e SH_CLIENT_ID="$SH_CLIENT_ID" -e SH_CLIENT_SECRET="$SH_CLIENT_SECRET" ghcr.io/eodash/eodash_catalog:0.6.6 eodash_catalog -gp
+          docker run -v "$PWD:/workspace" -w "/workspace" \
+            -e SH_INSTANCE_ID="$SH_INSTANCE_ID" \
+            -e SH_CLIENT_ID="$SH_CLIENT_ID" \
+            -e SH_CLIENT_SECRET="$SH_CLIENT_SECRET" \
+            ghcr.io/eodash/eodash_catalog:0.6.8 eodash_catalog -gp \
+            --catalog-endpoint https://gtif-cerulean.github.io/deside-catalog/staging/deside/
       - name: Deploy
         uses: JamesIves/github-pages-deploy-action@d92aa235d04922e8f08b40ce78cc5442fcfbfa2f # v4
         with:
