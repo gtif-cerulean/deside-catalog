@@ -811,6 +811,34 @@
       "collection_group": "A. Algorithms"
     },
     {
+      "rel": "child",
+      "href": "./Fast_Ice_NGI_GulfOfBothnia_EOAPI/collection.json",
+      "type": "application/json",
+      "title": "Landfast Sea Ice Motion Gulf of Bothnia",
+      "id": "Fast_Ice_NGI_GulfOfBothnia_EOAPI",
+      "themes": [
+        "Landfast Sea Ice"
+      ],
+      "agency": [
+        "Norwegian Geotechnical Institute (NGI)"
+      ],
+      "collection_group": "C. Sea Ice"
+    },
+    {
+      "rel": "child",
+      "href": "./Fast_Ice_NGI_BarrowPoint_EOAPI/collection.json",
+      "type": "application/json",
+      "title": "Landfast Sea Ice Motion Barrow Point",
+      "id": "Fast_Ice_NGI_BarrowPoint_EOAPI",
+      "themes": [
+        "Landfast Sea Ice"
+      ],
+      "agency": [
+        "Norwegian Geotechnical Institute (NGI)"
+      ],
+      "collection_group": "C. Sea Ice"
+    },
+    {
       "rel": "self",
       "href": "https://gtif-cerulean.github.io/deside-catalog/staging/deside/catalog.json",
       "type": "application/json"
