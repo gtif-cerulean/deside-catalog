@@ -50,6 +50,8 @@
     "RCM_eoapi",
     "route_optimization_indicator",
     "drift_deformation_indicator",
-    "harshness"
+    "harshness",
+    "fast_ice_ngi_gulfofbothnia_eoapi",
+    "fast_ice_ngi_barrowpoint_eoapi"
   ]
 }
