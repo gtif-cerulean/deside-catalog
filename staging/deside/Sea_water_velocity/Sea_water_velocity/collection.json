@@ -269,7 +269,7 @@
       "interval": [
         [
           "2025-01-01T00:00:00Z",
-          "2026-12-27T00:00:00Z"
+          "2026-12-28T00:00:00Z"
         ]
       ]
     }
@@ -280,7 +280,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 30843,
+      "file:size": 30858,
       "roles": [
         "collection-mirror"
       ]
